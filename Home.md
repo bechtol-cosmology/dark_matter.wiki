@@ -6,15 +6,18 @@ currently info is stored on a [Google doc hosted by Peter](https://docs.google.c
 
 Example key sections listed below (each will link to its own page)
 
-##Stellar Streams
+## Stellar Streams
 - key papers (obs and theory)
 - Potential collaborators
 - Data needed
 
-##Strong lensing
+## Strong lensing
 - key papers (obs and theory)
 - Potential collaborators
 - Data needed
+
+## Miscelaneous
+Other generally useful things. E.g. I've forked a version of my [astro_tools](https://github.com/bechtol-cosmology/astro_tools) repo into the bechtol-cosmology organisation in case other people might find some of that code useful -- this is just a mishmash of python functions I've written over the years that I find myself using time and time again.
 
 
 
