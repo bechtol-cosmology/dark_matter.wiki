@@ -12,7 +12,7 @@ Example key sections listed below (each will link to its own page)
 - Data needed
 - Code
 
-## Strong lensing
+## Strong Lensing
 - key papers (obs and theory)
 - Potential collaborators
 - Data needed
