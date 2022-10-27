@@ -1,1 +1,5 @@
-test
+- key papers (obs and theory)
+- Potential collaborators
+- Data needed
+- Code
+  - [Finding strongly lensed radio sources](https://github.com/ygordon/lensed_radio_sources)
