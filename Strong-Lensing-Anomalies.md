@@ -1,15 +1,15 @@
-# Overview
+## Overview
 
-# Data Needed
+## Data Needed
 
-# Code
+## Code
 
 - [Finding strongly lensed radio sources](https://github.com/ygordon/lensed_radio_sources)
 
-# Key Papers
-## Observations
+## Key Papers
+### Observations
 
-## Theory
+### Theory
 
-# Potential Collaborators
+## Potential Collaborators
 
