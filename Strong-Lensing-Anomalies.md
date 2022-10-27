@@ -9,7 +9,8 @@
 ## Key Papers
 ### Observations
 
-### Theory
+### Theory / simulations
+[A machine learning based approach to gravitational lens identification with the International LOFAR Telescope](https://ui.adsabs.harvard.edu/abs/2022MNRAS.517.1156R/abstract)
 
 ## Potential Collaborators
 
