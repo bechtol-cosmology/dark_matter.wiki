@@ -12,7 +12,7 @@ Example key sections listed below (each will link to its own page)
 - Data needed
 - Code
 
-## Strong Lensing
+## [Strong Lensing Anomalies](https://github.com/bechtol-cosmology/dark_matter/wiki/Strong-Lensing-Anomalies)
 - key papers (obs and theory)
 - Potential collaborators
 - Data needed
