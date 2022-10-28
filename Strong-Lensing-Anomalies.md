@@ -1,6 +1,10 @@
 ## Overview
 
 ## Data Needed
+ - sample of lensed radio sources
+   - VLA proposal for 15 targets -- TAC results due Nov 2022
+   - Finding lensed radio sources in survey catalog data (Michael leading)
+
 
 ## Code
 
